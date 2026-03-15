@@ -1,0 +1,8 @@
+{
+  "name": "Smart Medicine Reminder & Health Tracker",
+  "description": "A healthcare mobile application that helps patients and elderly users remember to take their medicines and track their health data.",
+  "requestFramePermissions": [
+    "notifications",
+    "geolocation"
+  ]
+}
